@@ -8,9 +8,11 @@ Flappy Bird 라는 게임은 매우 단순한 Running 게임 입니다.
 
 실제 유니티를 사용하여 게임을 만드는 과정은 이 [블로그](https://dgkanatsios.com/2014/07/02/a-flappy-bird-clone-in-unity-source-code-included-3/)를 참고하시면, Unity 3D를 사용하여 개발을 진행할 수 있습니다. 실제 데모는 [이 곳](http://unitysamples.azurewebsites.net/flappybirdclone.html)에서 해 볼 수 있습니다.
 
-시간 관계상 다음 주소에서 제공해주는 필요한 소스코드를 다운받도록 하겠습니다.
+아래 주소에서 제공해주는 필요한 소스코드를 다운받으면, 바로 게임에 CloudBread 를 붙여 볼 수 있습니다.
 https://github.com/dgkanatsios/FlappyBirdClone 
 
+아래 링크에서는 개발 하는 과정의 영상을 볼 수 있습니다.
+https://youtu.be/umWGSm0h8kE
 
 ## 2. Unity 에서 Flappy Bird 실행하기
 ![Unity Play Scene](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image003.png)
