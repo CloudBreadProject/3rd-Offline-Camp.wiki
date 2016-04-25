@@ -1,5 +1,27 @@
+## 6. Azure Mobile App 사용하기 (Http Rest API 호출)
+Azure Mobile App 은 HTTP RESTful API 를 지원하기 때문에, 어떠한 플랫폼에서든 Http Request만으로 사용 할 수 있습니다.
+CloudBread 역시 Azure Mobile App 을 바탕으로 하기 때문에, HTTP Request 하는 것만 익숙해지면, 쉽게 사용 하실 수 있습니다.
 
-CloudBread 클래스의 Login 함수 호출하기
+### Http 통신에 필요한 스크립트 추가하기
+
+### 애저 인증 구현
+Facebook SDK 에서 받아온 User Token을 사용하여, 애저에서 발급하는 토큰을 발급받을 것입니다.
+애저 인증 기능을 사용하기 위해서는 HTTP Request 할 때, Header 에 애저에서 발급받은 토큰을 항상 넣어야 한다는 것입니다.
+
+다음은 HTTP Request 를 하기 위해 꼭 필요한 헤더 값 입니다.
+```json
+"Accept" : "application/json"
+"Content-Type" : "application/json"
+"X-ZUMO-FEATURES" : "AJ"
+"ZUMO-API-VERSION" : 2.0.0
+"x-zumo-auth" : "<애저에서 발급받은 토큰>"
+```
+이 때, Azure 에서 발급받은 토큰을 x-zumo-auth 에 넣어 http 호출을 함으로써, 비정상적인 Http 호출을 막을 수 있습니다.
+위의 헤더를 관리하는 기능을 [AzureMobileAppRequestHelper.cs](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/CloudBread%20Scripts/CloudBread/AzureMobileAppRequestHelper.cs) 파일에서 하고 있습니다.
+
+
+
+FacebookManagerScript.cs 스크립트에서 CloudBread 클래스의 Login 함수 호출하기
 ```c#
 CloudBread cb = new CloudBread();
 cb.Login(AzureAuthentication.AuthenticationProvider.Facebook, aToken.TokenString, Callback_login);
