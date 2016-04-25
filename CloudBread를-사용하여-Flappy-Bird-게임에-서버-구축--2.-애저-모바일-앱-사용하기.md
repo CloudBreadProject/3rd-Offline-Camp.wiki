@@ -14,7 +14,7 @@ Facebook SDK 에서 받아온 User Token을 사용하여, 애저에서 발급하
 "ZUMO-API-VERSION" : 2.0.0
 "x-zumo-auth" : "<애저에서 발급받은 토큰>"
 ```
-이 때, Azure 에서 발급받은 토큰을 x-zumo-auth 에 넣어 http 호출을 함으로써, 비정상적인 Http 호출을 막을 수 있습니다.
+이 때, Azure 에서 발급받은 토큰을 `x-zumo-auth` 에 넣어 http 호출을 함으로써, 비정상적인 Http 호출을 막을 수 있습니다.
 
 ### Http 통신에 필요한 스크립트 추가하기
 1. [레포지토리의 코드](https://github.com/CloudBreadProject/3rd-Offline-Camp)를 다운받습니다.
