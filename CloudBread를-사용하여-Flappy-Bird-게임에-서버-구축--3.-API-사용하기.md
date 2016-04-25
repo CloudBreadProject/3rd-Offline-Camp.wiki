@@ -19,7 +19,7 @@ status : 500 Internal Server Error
 CloudBread.cs 파일에 CloudBread 서버에 회원 등록을 하기 위해 CBInsRegMember API 를 호출하도록 구현
 ```c#
 public void CBInsRegMember(Action<string, WWW> callback)
-        {
+{
     var ServerEndPoint = ServerAddress + "api/CBInsRegMember";
 
    WWWHelper helper = WWWHelper.Instance;
