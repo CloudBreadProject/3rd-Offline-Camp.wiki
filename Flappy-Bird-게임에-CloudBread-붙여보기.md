@@ -19,18 +19,23 @@ https://github.com/dgkanatsios/FlappyBirdClone
 
 ## 3. Unity 에 로그인 씬 만들기
 **마우스 오른쪽 버튼 클릭 - Create - Scene** 을 클릭하여 loginGame 씬 생성
+
 ![Unity Play Scene](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image009.png)
 
 **Assets – Scrips** 에 **FacebookLoginScript.cs** (C# Script) 생성하기
+
 ![Unity Play Scene](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image011.png)
 
 loginGame 씬에서 **마우스 오른쪽 – UI – Button** 클릭 해서 버튼 만들기
+
 ![Unity ui button add](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image013.png)
 
 **마우스 오른쪽 – Create Empty** 클릭해서 FacebookLoginManager라는 Gameobject 만들기
+
 ![Unity create empty](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image015.png)
 
 아까 만든 FacebookLoginScript를 드래그 해서 FacebookLoginManager에 추가하기
+
 ![Unity inspector](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image019.png)
 
 아래 순서대로 **새로 만든 버튼 클릭 – Inspector - On Click () - + 버튼** 클릭
@@ -44,4 +49,9 @@ FacebookLoginScipt.cs 에 아래와 같이 FacebookLoginBtnClick() 메소드 추
 **No Function – FacebookLoginScript – FacebookLoginBtnClicked()** 클릭
 ![register button event](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image029.png)
 
-## 
+
+## 4. Facebook SDK 를 이용한 로그인 구현
+     ①	Facebook에 앱 추가하기
+②	Azure Mobile App 에 페이스북 앱 추가하기
+
+
