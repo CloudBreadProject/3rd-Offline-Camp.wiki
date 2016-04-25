@@ -50,6 +50,7 @@ private void Callback_login(string id, WWW www)
     JsonReader jsonReader = new JsonReader();
     AuthData resultData = jsonReader.Read<AuthData>(resultJson);
 
+    // Azure 인증을 위해 발급받은 Azure Token 을 헤더에 추가
     AzureMobileAppRequestHelper.AuthToken = resultData.authenticationToken;
 
     // 게임에서 사용 할 userId 를 PlayerPrefs 에 저장
