@@ -21,6 +21,7 @@ CloudBread 메뉴가 생기는 것을 확인 할 수 있음
 **CloudBread – Resources – CB.Settings** 클릭
 
 ![Unity CloudBread settings](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image063.png)
+
 여기서 서버 주소와 암호화 키와 사용 여부를 설정 할 수 있음
 
 
@@ -35,7 +36,8 @@ CloudBread.CloudBread.RequestCBSelGameEvents (postData, callback);
 
 API Request에 대한 응답을 다음과 같이 콜백으로 받을 수 있음
 ```c#
-public void callback(CloudBread.CloudBread.ReceiveCBSelGameEvents[] callbackData){
+public void callback(CloudBread.CloudBread.ReceiveCBSelGameEvents[] callbackData)
+{
 	print (callbackData.ToString ());
 }
 ```
