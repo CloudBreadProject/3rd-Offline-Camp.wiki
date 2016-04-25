@@ -19,9 +19,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using Facebook.Unity;
-using Assets.Scripts.CloudBread;
-using JsonFx.Json;
-using UnityEngine.SceneManagement;
+
 
 public class FacebookLoginScript : MonoBehaviour {
 
@@ -122,3 +120,6 @@ public class FacebookLoginScript : MonoBehaviour {
 페이스북 SDK 를 사용하여 로그인 성공했을 때
 ![Facebook Login Success](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image041.png)
 
+
+지금까지 페이스북 SDK 를 사용하여 User Access Token, User ID, User Name 을 받는 것을 진행하였습니다.
+앞으로 이어질 내용에서는 Http Rest 통신을 사용하여 애저 인증을 사용하는 것과 CloudBread 서버를 사용하는 것에 대해 자세히 다루겠습니다.
