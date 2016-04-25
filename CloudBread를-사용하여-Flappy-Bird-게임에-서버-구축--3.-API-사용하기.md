@@ -1,18 +1,6 @@
 ## 6. CloudBread 서버 호출하기
 
-1. Http Request 를 쉽게 할 수 있도록 다음과 같은 파일 추가하기
-```
-AuthData.cs
-AzureAuthentication.cs
-AzureMobileAppRequestHelper.cs
-CloudBread.cs
-MemberData.cs
-MemberGameInfo.cs
-WWWHelper.cs
-```
-이 링크에서 다운받은 CloudBread 폴더를 프로젝트를 추가하기
-
-2. Facebook에서 발급한 UserToken 을 사용하여, 애저 모바일 앱 토큰 발급받기(https://www.github.com/cloudbreadproject/CloudBread-Client-Unity 참조)
+1. Facebook에서 발급한 UserToken 을 사용하여, 애저 모바일 앱 토큰 발급받기(https://www.github.com/cloudbreadproject/CloudBread-Client-Unity 참조)
 
 애저에서 Token과 UserID를 json 형식 제공
 ```json
