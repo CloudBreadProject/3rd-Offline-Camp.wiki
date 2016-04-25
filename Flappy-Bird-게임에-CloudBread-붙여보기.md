@@ -246,7 +246,7 @@ public class FacebookLoginScript : MonoBehaviour {
 
 1. Http Request 를 쉽게 할 수 있도록 다음과 같은 파일 추가하기
 ```
-[AuthData.cs](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/CloudBread%20Scripts/CloudBread/AuthData.cs)
+AuthData.cs
 AzureAuthentication.cs
 AzureMobileAppRequestHelper.cs
 CloudBread.cs
