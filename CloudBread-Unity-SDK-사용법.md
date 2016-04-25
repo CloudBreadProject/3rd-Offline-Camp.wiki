@@ -11,7 +11,7 @@ CloudBread 메뉴가 생기는 것을 확인 할 수 있음
 
 ### 3. PostMan 파일 추가하기
 * CloudBread – CB-PostMan 클릭
-* [PostMan 파일 다운받기](https://raw.githubusercontent.com/wiki/CloudBreadProject/CloudBread/20160326-CloudBread.json.postman_collection)
+* [PostMan Collection(2016-03-26버전)](https://raw.githubusercontent.com/wiki/CloudBreadProject/CloudBread/20160326-CloudBread.json.postman_collection) 다운로드
 * 다운받은 PostMan 파일 (`.json.postman_collection`)을 Import 시키기
 ![Unity CloudBread Postman Editor](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/Camp%20Docs/Flappy.fld/image061.png)
 
