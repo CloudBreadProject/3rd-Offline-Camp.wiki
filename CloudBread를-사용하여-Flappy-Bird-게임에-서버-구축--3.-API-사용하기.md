@@ -41,7 +41,7 @@ public void CBInsRegMember(Action<string, WWW> callback)
 }
 ```
 
-Login 콜백 함수에서 바로 CBInsRegMember 호출
+FacebookLoginManager.cs 의 Login 콜백 함수에서 바로 CBInsRegMember 호출
 ```c#
 private void Callback_login(string id, WWW www)
 {
