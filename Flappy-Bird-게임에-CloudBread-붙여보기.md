@@ -274,9 +274,30 @@ public class FacebookLoginScript : MonoBehaviour {
 status : 500 Internal Server Error
 ```
 
-CloudBread.cs 파일에 , CloudBread 서버에 회원 등록을 하기 위해 
-CBInsRegMember API 를 호출하도록 구현
+CloudBread.cs 파일에 CloudBread 서버에 회원 등록을 하기 위해 CBInsRegMember API 를 호출하도록 구현
+```c#
+        public void CBInsRegMember(Action<string, WWW> callback)
+        {
+            var ServerEndPoint = ServerAddress + "api/CBInsRegMember";
 
+            WWWHelper helper = WWWHelper.Instance;
+            helper.OnHttpRequest += OnHttpRequest;
+
+            MemberData memberData = new MemberData
+            {
+                MemberID_Members = (string)PlayerPrefs.GetString("userId"),
+                EmailAddress_Members = (string)PlayerPrefs.GetString("userId"),
+                Name1_Members = (string)PlayerPrefs.GetString("nickName")
+            };
+
+            JsonWriter jsonWriter = new JsonWriter();
+            string jsonBody = jsonWriter.Write(memberData);
+
+            helper.POST("CBInsRegMember", ServerEndPoint, jsonBody);
+
+            Callback = callback;
+        }
+```
 
 ## 7. CloudBread에 게임 기록 저장하기
 1. ScoreManagerScript.cs 파일 열기
