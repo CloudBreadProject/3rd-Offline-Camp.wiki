@@ -86,22 +86,6 @@ public class FacebookLoginScript : MonoBehaviour {
         }
     }
 
-    public void Callback_CBInsRegMember(string id, WWW www)
-    {
-        if (www.error != null) //새로 회원 가입
-        {
-            print("이미 가입된 회원");
-            StartGame();
-
-
-        }
-        else //이미 가입된 회원
-        {
-            print("새로 가입한 회원");
-            StartGame();
-        }
-    }
-
     public void StartGame()
     {
         SceneManager.LoadScene("mainGame");
@@ -164,6 +148,25 @@ private void Callback_login(string id, WWW www)
     CloudBread cb = new CloudBread();
     cb.CBInsRegMember(Callback_CBInsRegMember);
 }
+```
+
+
+```c#
+    public void Callback_CBInsRegMember(string id, WWW www)
+    {
+        if (www.error != null) //새로 회원 가입
+        {
+            print("이미 가입된 회원");
+            StartGame();
+
+
+        }
+        else //이미 가입된 회원
+        {
+            print("새로 가입한 회원");
+            StartGame();
+        }
+    }
 ```
 
 완성
