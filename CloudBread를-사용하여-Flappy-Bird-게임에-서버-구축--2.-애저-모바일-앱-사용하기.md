@@ -2,9 +2,7 @@
 Azure Mobile App 은 HTTP RESTful API 를 지원하기 때문에, 어떠한 플랫폼에서든 Http Request만으로 사용 할 수 있습니다.
 CloudBread 역시 Azure Mobile App 을 바탕으로 하기 때문에, HTTP Request 하는 것만 익숙해지면, 쉽게 사용 하실 수 있습니다.
 
-### Http 통신에 필요한 스크립트 추가하기
-
-### 애저 인증 구현
+### Azure 인증이란?
 Facebook SDK 에서 받아온 User Token을 사용하여, 애저에서 발급하는 토큰을 발급받을 것입니다.
 애저 인증 기능을 사용하기 위해서는 HTTP Request 할 때, Header 에 애저에서 발급받은 토큰을 항상 넣어야 한다는 것입니다.
 
@@ -17,10 +15,25 @@ Facebook SDK 에서 받아온 User Token을 사용하여, 애저에서 발급하
 "x-zumo-auth" : "<애저에서 발급받은 토큰>"
 ```
 이 때, Azure 에서 발급받은 토큰을 x-zumo-auth 에 넣어 http 호출을 함으로써, 비정상적인 Http 호출을 막을 수 있습니다.
-위의 헤더를 관리하는 기능을 [AzureMobileAppRequestHelper.cs](https://github.com/CloudBreadProject/3rd-Offline-Camp/blob/master/CloudBread%20Scripts/CloudBread/AzureMobileAppRequestHelper.cs) 파일에서 하고 있습니다.
 
+### Http 통신에 필요한 스크립트 추가하기
+1. [레포지토리의 코드](https://github.com/CloudBreadProject/3rd-Offline-Camp)를 다운받습니다.
+**3rd-Offline-Camp-master/CloudBread Scripts** 안에 있는 CloudBread 폴더를 프로젝트에 추가합니다.
+CloudBread 폴더 안에 다음과 같은 파일을 필요한 파일들 입니다.
+```
+AuthData.cs
+AzureAuthentication.cs
+AzureMobileAppRequestHelper.cs
+CloudBread.cs
+MemberData.cs
+MemberGameInfo.cs
+WWWHelper.cs
+```
 
+2. Json 파싱을 위해 JsonFX 파일을 링크에서 다운받습니다. [JsonFX Signed_v2.0.zip 다운로드](https://github.com/jsonfx/jsonfx/downloads)
+프로젝트의 **Assets - Plugs** 폴더에 다운받은 `JsonFx.Json.dll` 파일을 넣습니다.
 
+### Azure 토큰 발급받기
 FacebookManagerScript.cs 스크립트에서 CloudBread 클래스의 Login 함수 호출하기
 ```c#
 CloudBread cb = new CloudBread();
