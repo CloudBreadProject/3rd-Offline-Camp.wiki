@@ -1,7 +1,3 @@
-Welcome to the 3rd-Offline-Camp wiki!
-\
-# Flappy Bird 게임에 CloudBread 붙여보기
-
 ## 1. Flappy Bird 게임 만들기
 
 Flappy Bird 라는 게임은 매우 단순한 Running 게임 입니다.
