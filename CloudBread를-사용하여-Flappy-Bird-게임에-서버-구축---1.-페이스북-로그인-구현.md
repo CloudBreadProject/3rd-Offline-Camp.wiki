@@ -25,6 +25,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using Facebook.Unity;
+using UnityEngine.SceneManagement;
 
 
 public class FacebookLoginScript : MonoBehaviour {
