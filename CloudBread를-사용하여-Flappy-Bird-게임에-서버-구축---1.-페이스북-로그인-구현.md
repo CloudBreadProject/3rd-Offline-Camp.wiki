@@ -14,7 +14,7 @@
 ```
 * Facebook 앱 ID : 207398879650397
 * Facebook 앱 시크릿 코드 : f579bfdd4a5abc80c24c2a2696a30983
-* Facebook User Token : CAAC8oNCMYl0BANfZCp0XVmXZCSOhcUi3dRGVTZAhyGSboUiZCGrpsFMXci9ZCZCFjMmqpIRap75c7GqmxRTaSLXPdZA2rc9ixSNDOkntShMS7Aouu43GaSbuXDX36kxtQlZBRUijhuQtL5wJhUVa4uf1IcVIIr2DMurCKTEOLudZCMDZC0epFWDMRxUkVvqLEDyT4Cqb5ZBXEx35v7iJPwUVgnu
+* Facebook User Token : CAAC8oNCMYl0BAC0EQnxEOUyNijBiXhkQOo92tyiqMJKE8Ou0yuCJt1bu21mjfFJzQSmnFibSQG28TwC3bvbenxZBZBZCrO8XEHZCZBQC0NZAzcMeX8ZBhZCIkRyfnyP40ghZApMq5ThyOrqhxOPr7c1XIp3CZCwPuXIZAdxfdVrAunNNcvwCk6RZB9XaIz4ZBokkI8wr7ydYZAZCzZBNKZBHReIVrpWhv
 ```
 3. SDK 다운로드 하기 (https://developers.facebook.com/docs/unity)
 4. Unity 프로젝트에 SDK 추가하기 (위 사이트의 Getting Started 참고)
