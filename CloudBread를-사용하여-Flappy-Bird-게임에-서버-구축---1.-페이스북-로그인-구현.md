@@ -1,4 +1,4 @@
-## 4. Facebook 앱 추가 및 Azure Mobile App 에 Facebook 등록하기
+## 4. Facebook 앱 추가 및 Azure Mobile App 에 Facebook 등록하기 (생략)
 1. Facebook에 앱 추가하기
 2. Azure Mobile App 에 페이스북 앱 추가하기
 
@@ -10,6 +10,11 @@ https://azure.microsoft.com/ko-kr/documentation/articles/mobile-services-how-to-
 	https://<mobile_service>.azure-mobile.net/login/facebook
 
 ## 5. Facebook SDK 를 이용한 로그인 구현
+```
+* Facebook 앱 ID : 207398879650397
+* Facebook 앱 시크릿 코드 : f579bfdd4a5abc80c24c2a2696a30983
+* Facebook User Token : CAAC8oNCMYl0BANfZCp0XVmXZCSOhcUi3dRGVTZAhyGSboUiZCGrpsFMXci9ZCZCFjMmqpIRap75c7GqmxRTaSLXPdZA2rc9ixSNDOkntShMS7Aouu43GaSbuXDX36kxtQlZBRUijhuQtL5wJhUVa4uf1IcVIIr2DMurCKTEOLudZCMDZC0epFWDMRxUkVvqLEDyT4Cqb5ZBXEx35v7iJPwUVgnu
+```
 3. SDK 다운로드 하기 (https://developers.facebook.com/docs/unity)
 4. Unity 프로젝트에 SDK 추가하기 (위 사이트의 Getting Started 참고)
 5. loginGame 에서 버튼 클릭했을 때, Facebook Permission 받아오도록 구현 (위 사이트의 Example 참고해서 FacebookLoginScript 구현)
