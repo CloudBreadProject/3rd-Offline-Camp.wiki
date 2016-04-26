@@ -1,15 +1,15 @@
 ## 4. Facebook 앱 추가 및 Azure Mobile App 에 Facebook 등록하기 (생략)
----
-1. Facebook에 앱 추가하기
-2. Azure Mobile App 에 페이스북 앱 추가하기
 
-아래 사이트에서 자세하게 볼 수 있습니다.
-https://azure.microsoft.com/ko-kr/documentation/articles/mobile-services-how-to-register-facebook-authentication/
+~~1. Facebook에 앱 추가하기~~
+~~2. Azure Mobile App 에 페이스북 앱 추가하기~~
 
-	중요
-	Advanced 탭을 클릭하고, Valid OAuth redirect URIs에 아래URL 형식 입력한 다음 Save Changes를 클릭합니다.
-	https://<mobile_service>.azure-mobile.net/login/facebook
----
+~~아래 사이트에서 자세하게 볼 수 있습니다.~~
+~~https://azure.microsoft.com/ko-kr/documentation/articles/mobile-services-how-to-register-facebook-authentication/~~
+
+~~중요~~
+~~Advanced 탭을 클릭하고, Valid OAuth redirect URIs에 아래URL 형식 입력한 다음 Save Changes를 클릭합니다.~~
+~~https://<mobile_service>.azure-mobile.net/login/facebook~~
+
 ## 5. Facebook SDK 를 이용한 로그인 구현
 ```
 * Facebook 앱 ID : 207398879650397
