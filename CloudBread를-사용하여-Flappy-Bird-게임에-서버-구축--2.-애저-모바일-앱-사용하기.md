@@ -34,7 +34,7 @@ WWWHelper.cs
 프로젝트의 **Assets - Plugs** 폴더에 다운받은 `JsonFx.Json.dll` 파일을 넣습니다.
 
 ### Azure 토큰 발급받기
-FacebookManagerScript.cs 스크립트에서 CloudBread 클래스의 Login 함수 호출하기
+FacebookLoginScipt.cs 스크립트에서 CloudBread 클래스의 Login 함수 호출하기 (// TODO 부분에 추가하기)
 ```c#
 CloudBread cb = new CloudBread();
 cb.Login(AzureAuthentication.AuthenticationProvider.Facebook, aToken.TokenString, Callback_login);
